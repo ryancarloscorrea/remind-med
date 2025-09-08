@@ -7,7 +7,11 @@
   "scripts": {
     "start": "node src/index.js",
     "dev": "node --watch src/index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:system": "node test-system.js",
+    "test:meds": "node create-test-meds.js",
+    "test:confirmations": "node test-confirmations.js",
+    "monitor": "node monitor-system.js"
   },
   "keywords": [
     "whatsapp",

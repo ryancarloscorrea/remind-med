@@ -8,8 +8,8 @@ import { Med } from '../models/Med.js';
 const seedData = {
   contacts: [
     {
-      name: 'João Silva',
-      phone: '5567999999999' // Formato E.164 sem +
+      name: 'Ryan Correa',
+      phone: '5567992846268' // Formato E.164 sem +
     }
   ],
   meds: [

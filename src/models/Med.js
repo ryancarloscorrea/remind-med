@@ -44,7 +44,7 @@ export class Med {
 
     // Validar que pelo menos um tipo de agendamento foi fornecido
     const hasFixedTimes = data.fixedTimes && Array.isArray(data.fixedTimes) && data.fixedTimes.length > 0;
-    const hasInterval = data.startTime && data.intervalHours;
+    const hasInterval = data.startTime && data.intervalHours !== undefined;
 
     if (!hasFixedTimes && !hasInterval) {
       throw new Error('Deve fornecer fixedTimes OU startTime + intervalHours');

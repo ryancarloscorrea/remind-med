@@ -63,7 +63,7 @@ router.post('/', async (req, res) => {
     const medData = {
       name: name.trim(),
       startTime,
-      intervalHours: intervalHours ? Number(intervalHours) : null,
+      intervalHours: intervalHours ? Number(intervalHours) : undefined,
       fixedTimes,
       notificationBeforeMinutes: Number(notificationBeforeMinutes),
       confirmationDelayMinutes: Number(confirmationDelayMinutes),
